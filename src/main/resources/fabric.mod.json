@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "celular",
+  "version": "${version}",
+  "name": "Celular",
+  "environment": "client",
+  "entrypoints": { "client": ["br.celular.CelularMod"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
